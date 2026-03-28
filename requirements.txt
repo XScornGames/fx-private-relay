@@ -1,9 +1,9 @@
 boto3==1.35.54
 codetiming==1.4.0
-cryptography==43.0.3
-Django==4.2.16
+cryptography==46.0.6
+Django==4.2.29
 dj-database-url==2.3.0
-django-allauth[socialaccount]==65.1.0
+django-allauth[socialaccount]==65.14.1
 django-cors-headers==4.6.0
 django-csp==4.0b2
 django-debug-toolbar==4.4.6
@@ -28,8 +28,8 @@ pem==23.1.0
 psycopg[c]==3.2.3
 PyJWT==2.9.0
 python-decouple==3.8
-pyOpenSSL==24.2.1
-requests==2.32.3
+pyOpenSSL==26.0.0
+requests==2.33.0
 sentry-sdk==2.17.0
 whitenoise==6.8.2
 
@@ -46,7 +46,7 @@ pytest-django==4.9.0
 responses==0.25.3
 
 # linting
-black==24.10.0
+black==26.3.1
 ruff==0.7.2
 
 # type hinting
